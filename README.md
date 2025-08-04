@@ -9,7 +9,7 @@
 
 ### CREDIT
 - BASE CODE [@Project Rerechan](https://t.me/fn_project) & [@GITHUB](https://github.com/topics/autoscript)
-     <p align="center"><img src="https://img.shields.io/badge/%20COPYRIGHT%20%C2%A9%202024-%20By%20FProject_Rerechan%2C%20Inc-blue"></p> 
+     <p align="center"><img src="https://img.shields.io/badge/%20COPYRIGHT%20%C2%A9%202025-%20By%20FProject_Rerechan%2C%20Inc-blue"></p> 
 
     
 ### INSTALL SCRIPT
@@ -30,7 +30,7 @@ tmux attach-session -t rerechan
  <p align="center"> 
  <img src="https://img.shields.io/badge/-Demo%20%26%20Script-brightgreen"> 
 
-  ![image](./menu.png)<br></html> 
+  ![image](./IMG_20250805_021337.jpg)<br></html> 
 
 ### VPS Support:
 - KVM, NVME, OpenVZ7
